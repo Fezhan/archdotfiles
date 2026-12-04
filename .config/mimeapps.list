@@ -5,7 +5,9 @@ text/plain=code-oss.desktop
 inode/directory=thunar.desktop
 x-scheme-handler/rpi-imager=com.raspberrypi.rpi-imager-uri-handler.desktop
 application/zip=xarchiver.desktop
+application/pkix-cert=vim.desktop
 
 [Added Associations]
 application/zip=xarchiver.desktop;
 text/plain=libreoffice-calc.desktop;code-oss.desktop;
+application/pkix-cert=vim.desktop;

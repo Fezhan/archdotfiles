@@ -4,7 +4,6 @@
 ---@module 'hl'
 
 hl.env("QT_QPA_PLATFORMTHEME", "qt6ct")
-hl.env("AQ_DRM_DEVICES", "/dev/dri/card1:/dev/dri/card2")
 hl.env("HYPRCURSOR_THEME", "BreezeX-Dark")
 hl.env("HYPRCURSOR_SIZE", "24")
 
@@ -24,7 +23,7 @@ hl.monitor({
 hl.monitor({
     output   = "desc:Philips Consumer Electronics Company PHL 243S5L UK01905026932",
     mode     = "1920x1080@60",
-    position = "0x-1080",
+    position = "-960x-1080",
     scale    = 1,
 })
 
@@ -32,13 +31,7 @@ hl.monitor({
 hl.monitor({
     output   = "desc:LG Electronics LG HDR 4K 507NTKFPY365",
     mode     = "3840x2160@60",
-    position = "1920x-1080",
-    scale    = 1,
+    position = "960x-1080",
+    scale    = 2,
 })
 
-hl.monitor({
-    output   = "desc:LTM LCD 0x01010101",
-    mode     = "3840x2160@60",
-    position = "1920x-1080",
-    scale    = 1,
-})

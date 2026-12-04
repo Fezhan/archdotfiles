@@ -46,6 +46,8 @@ hl.bind(mainMod .. " + " .. "ALT" .. " + " .. "P", hl.dsp.window.pin())
 
 hl.bind(mainMod .. " + " .. "RETURN", hl.dsp.exec_cmd("firefox"))
 
+hl.bind(mainMod .. " + " .. "SHIFT" .. " + " .. "RETURN", hl.dsp.exec_cmd("microsoft-edge-stable"))
+
 hl.bind(mainMod .. " + " .. "SHIFT" .. " + " .. "P", hl.dsp.exec_cmd("firefox -p"))
 
 hl.bind(mainMod .. " + " .. "C", hl.dsp.exec_cmd("code"))

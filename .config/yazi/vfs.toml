@@ -1,0 +1,11 @@
+[sftp.legiongo]
+host = "steamdeck.local"     # Replace with your server's IP or hostname (e.g. your-steamdeck.local)
+user = "deck"        # Replace with your remote username
+port = 22            # SSH port
+key_file = "~/.ssh/personal"
+
+[sftp.bs]
+host = "bs.local"
+user = "handesh"
+port = 22
+key_file = "~/.ssh/personal"

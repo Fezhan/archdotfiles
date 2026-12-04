@@ -1,0 +1,9 @@
+[[mgr.prepend_keymap]]
+on = [ "g", "s" ]
+run = "cd sftp://legiongo"
+desc = "Connect to the LegionGo"
+
+[[mgr.prepend_keymap]]
+on = [ "g", "b" ]
+run = "cd sftp://bs"
+desc = "Connect to bs.local"
