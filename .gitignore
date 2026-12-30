@@ -18,6 +18,9 @@ Documents/
 !.config/hypr/
 !.config/hypr/**
 
+!.config/cliphist/
+!.config/cliphist/**
+
 !.config/icon-explorer/
 !.config/icon-explorer/**
 
