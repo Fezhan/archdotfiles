@@ -9,5 +9,6 @@ hl.config({
         inactive_timeout = 20,
         hide_on_key_press = true,
         hide_on_touch = true,
+	enable_hyprcursor = false,
     },
 })
