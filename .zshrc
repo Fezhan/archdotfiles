@@ -2,14 +2,10 @@
 # ZSH CORE SETTINGS
 # ==============================
 
-export ZSH="$HOME/.oh-my-zsh"
 ZSH_THEME="robbyrussell"
 plugins=(git fast-syntax-highlighting )
 
 export ZSH_CUSTOM="$ZSH/plugins"
-
-source $ZSH/oh-my-zsh.sh
-
 
 # History
 HISTFILE=~/.zshhistfile
@@ -163,7 +159,7 @@ export XCURSOR_THEME=BreezeX-Dark
 export XCURSOR_SIZE=24
 export PATH="$PATH:/home/handesh/.local/bin"
 export HYPRSHOT_DIR=~/Desktop/Screenshots
-
+export ZSH="/usr/share/oh-my-zsh"
 export XDG_CURRENT_DESKTOP=Hyprland
 export XDG_SESSION_TYPE=wayland
 export XDG_SESSION_DESKTOP=Hyprland
@@ -173,4 +169,5 @@ export QT_QPA_PLATFORMTHEME=qt5ct
 export EDITOR=vim
 export MANPAGER="less -R"
 export PAGER="less"
+source /usr/share/zsh/plugins/zsh-autosuggestions/zsh-autosuggestions.zsh
 

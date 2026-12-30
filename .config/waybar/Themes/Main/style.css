@@ -138,8 +138,7 @@
 /* Workspaces stuff */
 #workspaces button {
 	/*font-weight: bold;*/
-	padding-left: 2pt;
-	padding-right: 2pt;
+	padding: 0 5pt;
 	color: @white;
 	background: @unfocused;
 }

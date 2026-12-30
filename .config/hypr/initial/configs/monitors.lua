@@ -23,7 +23,7 @@ hl.monitor({
 hl.monitor({
     output   = "desc:Philips Consumer Electronics Company PHL 243S5L UK01905026932",
     mode     = "1920x1080@60",
-    position = "-960x-1080",
+    position = "0x-1080",
     scale    = 1,
 })
 
@@ -31,7 +31,7 @@ hl.monitor({
 hl.monitor({
     output   = "desc:LG Electronics LG HDR 4K 507NTKFPY365",
     mode     = "3840x2160@60",
-    position = "960x-1080",
+    position = "1920x-1080",
     scale    = 2,
 })
 

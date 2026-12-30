@@ -4,7 +4,7 @@
 hl.env("QT_QPA_PLATFORMTHEME", "qt6ct")
 
 -- Hybrid graphics: AMD primary, NVIDIA secondary
-hl.env("AQ_DRM_DEVICES", "/dev/dri/amd-igpu")
+hl.env("AQ_DRM_DEVICES", "/home/handesh/.config/hypr/igpu:/home/handesh/.config/hypr/dgpu")
 
 -- Cursor configuration
 hl.env("HYPRCURSOR_THEME", "BreezeX-Dark")
